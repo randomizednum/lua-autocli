@@ -1,0 +1,1 @@
+autocli is a hacky Lua module that turns usage strings into option parsers.
